@@ -1,0 +1,347 @@
+.pokemon-main {
+    padding: 10px;
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    align-items: center;
+   
+}
+
+.img1 {
+    /* margin-right: 20px;  */
+    background-color: white;
+    padding: 5px;
+    border-radius: 2px solid gray;
+    box-shadow: 0 0 30px;
+    border: 1px solid gray;
+}
+
+.img2 {
+    padding: 5px;
+    background-color: gray;
+    transition: transform 0.3s ease;
+}
+.img2:hover {
+  transform: scale(0.8);
+    
+        
+}
+.img3 {
+    padding: 5px;
+    background-color: white;
+    border-radius: 2px solid gray;
+    box-shadow: 0 0 30px;
+    border: 1px solid gray;
+}
+.img3:hover {
+  transform: scale(0.8);
+}
+.img4 {
+    padding: 5px;
+    background-color: white;
+    border-radius: 2px solid gray;
+    box-shadow: 0 0 30px;
+    border: 1px solid gray;
+}
+.img4:hover {
+  transform: scale(1.2);
+}
+.img5 {
+    padding: 5px;
+    background-color: white;
+    border-radius: 2px solid gray;
+    box-shadow: 0 0 30px;
+    border: 1px solid gray;
+}
+.img5:hover {
+  transform: scale(1.2);
+}
+.img6 {
+    padding: 5px;
+    background-color: white;
+    border-radius: 2px solid gray;
+    box-shadow: 0 0 30px;
+    border: 1px solid gray;
+}
+.img6:hover {
+  transform: scale(1.2);
+}
+.img2, .img3, .img4, .img5, .img6 {
+    margin-left: 10px;
+}
+.img1:hover {
+  transform: scale(0.8);
+}
+
+/* <!-- logo section complete --> */
+
+.main-nav {
+  width: 100%;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.main-nav ul {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 15px 0;
+}
+
+.main-nav ul li a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.main-nav ul li a i {
+  font-size: 22px;
+  margin-bottom: 3px;
+  color: #777;
+  transition: 0.3s ease;
+}
+
+/* Active item */
+/* .main-nav ul li.active,
+.main-nav ul li:hover {
+  background: #a9a9a9;
+  padding: 12px 18px;
+  border-radius: 4px;
+} */
+
+/* .main-nav ul li.active a span,
+.main-nav ul li:hover a span,
+.main-nav ul li.active a i,
+.main-nav ul li:hover a i {
+  color: white; */
+
+
+/* Bottom rainbow color bar */
+.color-bar {
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(to right,
+    #e83e3e,
+    #ff7f00,
+    #ffd700,
+    #32cd32,
+    #00bfff,
+    #1e3ff5
+  );
+}
+.f:hover {
+    background-color: rgb(56, 9, 145);
+    padding: 25px 40px;
+  border-radius: 4px;
+}
+.a:active, .a:hover {
+    background-color: rgb(250, 4, 4);
+    padding: 25px 40px;
+  border-radius: 4px;
+  color: #ddd;
+  
+}
+
+
+
+
+
+
+/* <!-- nav bar section complete  --> */
+
+
+
+
+
+/* 
+.container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.main-banner {
+  flex: 2;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.main-banner img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+.main-banner .caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(128, 0, 255, 0.85);
+  color: white;
+  padding: 20px;
+}
+
+.cards {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}*/
+
+.card {
+  border-radius: 8px;
+  overflow: hidden;
+  color: white;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* .card img {
+  width: 100%;
+  display: block;
+}
+
+.card .caption {
+  padding: 15px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+  .orange { background: #f58220; }
+  .green { background: #4caf50; }
+  .blue { background: #00aaff; }
+  .black { background: #333; }
+  .yellow { background: #ffcc00; }  */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* ===== Main Banner ===== */
+.main-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.main-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.main-banner .caption {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: #6b4fb3;
+  color: #fff;
+  padding: 20px;
+}
+
+.main-banner h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.main-banner p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* ===== Right Cards Grid ===== */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: minmax(150px, auto);
+  gap: 20px;
+}
+
+/* ===== Card Base ===== */
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card .caption {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 12px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ===== Color Overlays ===== */
+.card.orange .caption {
+  background: #f58220;
+}
+
+.card.green .caption {
+  background: #4caf50;
+}
+
+.card.blue .caption {
+  background: #29b6f6;
+}
+
+.card.yellow .caption {
+  background: #fbc02d;
+  color: #000;
+}
+
+.card.black .caption {
+  background: #000;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
